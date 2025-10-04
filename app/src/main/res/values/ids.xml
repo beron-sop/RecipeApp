@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etTitle" type="id" />
+    <item name="etDescription" type="id" />
+    <item name="btnAddSweet" type="id" />
+    <item name="recyclerView" type="id" />
+</resources>
